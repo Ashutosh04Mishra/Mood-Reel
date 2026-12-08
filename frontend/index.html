@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoodReel</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="../artifacts/movie-clapperboard-part-2-svgrepo-com.svg">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#">
+      <!-- Placeholder logo: replace this whole <svg> with your own -->
+      <!-- <svg class="logo" viewBox="0 0 24 24" width="28" height="28" fill="none"
+           stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="9" width="18" height="11" rx="2"></rect>
+        <path d="M3 9l3-5h4L7 9M11 9l3-5h4l-3 5"></path>
+      </svg> -->
+      <img class="logo" src="../artifacts/movie-clapperboard-part-2-svgrepo-com.svg" alt="MoodReel Logo" width="38" height="38">
+      <span>MoodReel</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h1>What should you watch tonight?</h1>
+
+      <form id="form">
+        <fieldset>
+          <legend>How are you feeling?</legend>
+          <div class="choices">
+            <label><input type="radio" name="mood" value="happy" checked><span>Happy</span></label>
+            <label><input type="radio" name="mood" value="sad"><span>Sad</span></label>
+            <label><input type="radio" name="mood" value="neutral"><span>Neutral</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Which movies?</legend>
+          <div class="choices">
+            <label><input type="radio" name="industry" value="Both" checked><span>Both</span></label>
+            <label><input type="radio" name="industry" value="Hollywood"><span>Hollywood</span></label>
+            <label><input type="radio" name="industry" value="Bollywood"><span>Bollywood</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Pick any genres (leave empty for all)</legend>
+          <div class="choices" id="genres">Loading genres…</div>
+        </fieldset>
+
+        <fieldset>
+          <legend>How recent?</legend>
+          <div class="choices">
+            <label><input type="radio" name="years" value="5"><span>Last 5 years</span></label>
+            <label><input type="radio" name="years" value="10" checked><span>Last 10 years</span></label>
+            <label><input type="radio" name="years" value="15"><span>Last 15 years</span></label>
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <label class="choices-single">
+            <input type="checkbox" name="gems"><span>Hidden gems only</span>
+          </label>
+          <button type="submit" class="primary">Find movies</button>
+        </div>
+      </form>
+    </section>
+
+    <p id="status" role="status"></p>
+
+    <section id="results" class="grid" aria-live="polite"></section>
+
+    <div class="more">
+      <button id="next" class="primary" hidden>Show next 5</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    This product uses the TMDB API but is not endorsed or certified by TMDB.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
