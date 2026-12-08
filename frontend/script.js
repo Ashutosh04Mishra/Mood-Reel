@@ -1,5 +1,5 @@
 // Where your FastAPI server runs
-const API = "http://127.0.0.1:8000";
+const API = "https://mood-reel-cw0h.onrender.com";
 
 const form = document.getElementById("form");
 const genresBox = document.getElementById("genres");
